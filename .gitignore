@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+peoples nations/
+*.csv
+*.xml
+*.gz
+.ruff_cache

@@ -1,0 +1,2 @@
+This is the documentation for the Quorum Raid that Lily performed on 2026-02-14. (was supposed to be 2026-02-07 but you know what happened lol)
+All scripts I wrote are in the repository. To the best of my knowledge, they are all legal and follow site rules, but they should not necessarily be assumed to be legal. It remains the player's responsibility to ensure any tools they use comply with the Script Rules.
